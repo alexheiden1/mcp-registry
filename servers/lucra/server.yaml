@@ -1,0 +1,23 @@
+name: lucra
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - creator-marketing
+    - advertising
+    - payouts
+    - remote
+about:
+  title: Lucra
+  description: Run creator marketing from chat. Review creator videos, launch and manage creator ads, read ad results, and pay creators.
+  icon: https://avatars.githubusercontent.com/u/347934365?v=4
+remote:
+  transport_type: streamable-http
+  url: https://api.onlucra.com/api/mcp
+oauth:
+  - provider: lucra
+    secret: lucra.personal_access_token
+    env: LUCRA_PERSONAL_ACCESS_TOKEN
